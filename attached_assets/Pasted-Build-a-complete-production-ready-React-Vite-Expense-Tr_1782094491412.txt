@@ -1,0 +1,276 @@
+Build a complete production-ready React + Vite Expense Tracker application called **ExpenseFlow AI**.
+
+This is an internship project and MUST demonstrate practical usage of React Hooks including:
+
+* useState
+* useEffect
+* useRef
+* useMemo
+* useCallback
+
+The UI should be modern, futuristic, responsive, and visually impressive, inspired by premium fintech SaaS dashboards.
+
+Tech Stack:
+
+* React.js
+* Vite
+* Tailwind CSS
+* Framer Motion
+* Axios
+* Recharts
+* React Icons
+* JSON Server as mock backend
+
+Project Structure:
+
+src/
+├── components/
+│   ├── Sidebar.jsx
+│   ├── Navbar.jsx
+│   ├── Dashboard.jsx
+│   ├── StatsCard.jsx
+│   ├── ExpenseChart.jsx
+│   ├── ExpenseForm.jsx
+│   ├── ExpenseList.jsx
+│   ├── ExpenseItem.jsx
+│   ├── SearchFilter.jsx
+│   ├── CategoryPieChart.jsx
+│
+├── hooks/
+│   └── useExpenses.js
+│
+├── services/
+│   └── api.js
+│
+├── utils/
+│   ├── chartData.js
+│   └── helpers.js
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+
+Backend:
+Use JSON Server running on port 5000.
+
+API Endpoints:
+GET /expenses
+POST /expenses
+PUT /expenses/:id
+DELETE /expenses/:id
+
+Expense Object Structure:
+
+{
+"id": 1,
+"title": "Groceries",
+"amount": 1200,
+"category": "Food",
+"date": "2026-06-20"
+}
+
+---
+
+## UI REQUIREMENTS
+
+Create a premium dark glassmorphism dashboard.
+
+Design Style:
+
+* Dark luxury theme
+* Blue/Purple/Orange background glow effects
+* Glassmorphism cards
+* Soft shadows
+* Rounded corners
+* Smooth animations
+* Responsive mobile and desktop layout
+
+Layout:
+
+Sidebar on left.
+
+Main content:
+
+1. Dashboard Header
+
+   * ExpenseFlow AI title
+   * User profile badge
+
+2. KPI Cards Section
+
+   * Total Expense
+   * Monthly Expense
+   * Transactions Count
+   * Average Expense
+   * Highest Expense
+
+Use Framer Motion hover animations.
+
+3. Expense Analytics Section
+
+   * Large Area Chart using Recharts
+   * Monthly expense trend
+   * Gradient filled area chart
+   * Monthly growth metric
+   * Peak month metric
+   * Total tracked amount metric
+
+4. Expense Management Section
+
+Two-column layout:
+
+Left:
+
+* Add Expense Form
+
+Right:
+
+* Recent Expenses List
+
+5. Analytics Section
+
+Include:
+
+* Pie Chart showing category distribution
+* Category summary cards
+
+6. Search & Filter Section
+
+Allow:
+
+* Search by title
+* Filter by category
+* Sort by amount
+* Sort by date
+
+---
+
+## REACT HOOK REQUIREMENTS
+
+useState:
+
+* Manage all form inputs
+* Search state
+* Filter state
+* Expenses state
+
+useEffect:
+
+* Fetch expenses from JSON Server on initial load
+* Refresh data after CRUD operations
+
+useRef:
+
+* Auto-focus expense title field on page load
+* Refocus after adding expense
+
+useMemo:
+
+* Total expenses calculation
+* Monthly spending calculation
+* Average expense calculation
+* Category summary calculation
+* Filtered expense list
+
+useCallback:
+
+* Add expense function
+* Delete expense function
+* Edit expense function
+* Fetch expenses function
+
+---
+
+## FUNCTIONAL REQUIREMENTS
+
+Add Expense:
+
+* Form validation
+* Save to JSON Server
+* Show success notification
+
+Edit Expense:
+
+* Update existing expense
+
+Delete Expense:
+
+* Confirmation dialog
+* Remove expense
+
+Expense List:
+
+* Animated expense cards
+* Category badge
+* Date display
+* Edit/Delete buttons
+
+Search:
+
+* Real-time filtering
+
+Filter:
+
+* Category filter dropdown
+
+Charts:
+
+* Area Chart
+* Pie Chart
+
+Calculations:
+
+* Total Expenses
+* Average Expense
+* Highest Expense
+* Monthly Spending
+* Transaction Count
+
+---
+
+## ANIMATIONS
+
+Use Framer Motion.
+
+Animate:
+
+* Page load
+* Cards
+* Chart section
+* Expense list items
+* Form section
+
+Hover Effects:
+
+* Scale cards
+* Glow effects
+* Button interactions
+
+---
+
+## CODE QUALITY
+
+Requirements:
+
+* Clean component architecture
+* Reusable components
+* Custom hook for expense operations
+* Proper error handling
+* Loading states
+* Responsive design
+* Well-commented code
+
+Generate all files completely with working code.
+
+Do not generate placeholders.
+
+Provide a fully functional expense tracker that runs immediately after:
+
+npm install
+npm run dev
+
+and JSON Server:
+
+json-server --watch db.json --port 5000
+
+The final application should look like a modern fintech SaaS dashboard and satisfy all internship requirements for React Hooks, API integration, performance optimization, responsiveness, and CRUD functionality.
