@@ -43,7 +43,7 @@ export default function ExpenseForm({ editingExpense, onCancelEdit }: ExpenseFor
     resolver: zodResolver(expenseSchema),
     defaultValues: {
       title: "",
-      amount: undefined,
+      amount: 0,
       category: "",
       date: format(new Date(), "yyyy-MM-dd"),
       notes: "",
@@ -63,7 +63,7 @@ export default function ExpenseForm({ editingExpense, onCancelEdit }: ExpenseFor
     } else {
       form.reset({
         title: "",
-        amount: undefined as any,
+        amount: 0,
         category: "",
         date: format(new Date(), "yyyy-MM-dd"),
         notes: "",
@@ -98,7 +98,7 @@ export default function ExpenseForm({ editingExpense, onCancelEdit }: ExpenseFor
         toast({ title: "Expense created" });
         form.reset({
           title: "",
-          amount: undefined as any,
+          amount: 0,
           category: "",
           date: format(new Date(), "yyyy-MM-dd"),
           notes: "",
